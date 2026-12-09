@@ -7,6 +7,13 @@
   <meta name="description" content="Première édition de SoCraTes Lille, le 16 avril 2027 à Epitech Lille : un forum ouvert organisé par Software Craft Lille autour du développement logiciel, du Software Craft et des tests.">
   <link rel="icon" href="./assets/logo_no_text.ico" type="image/x-icon">
   <link rel="stylesheet" href="./styles.css">
+  <script>
+    window.addEventListener("message", function (event) {
+      const widget = document.getElementById("haWidget");
+      if (!widget || event.source !== widget.contentWindow || !event.data || typeof event.data.height !== "number" || !Number.isFinite(event.data.height)) return;
+      widget.style.height = event.data.height + "px";
+    });
+  </script>
 </head>
 <body>
   <a class="skip-link" href="#contenu">Aller au contenu</a>
@@ -132,7 +139,7 @@
           <div><dt>Adresse</dt><dd>101 Rue de l’Hôpital Militaire,<br>59000 Lille, France</dd></div>
           <div><dt>Accessibilité du lieu</dt><dd>Accessible aux personnes à mobilité réduite (PMR)</dd></div>
           <div><dt>Langue des échanges</dt><dd>Français</dd></div>
-          <div><dt>Tarif</dt><dd>À annoncer</dd></div>
+          <div><dt>Tarifs</dt><dd>Individuel : 25 € · Entreprise : 50 € pour la journée entière, petit déjeuner et déjeuner inclus</dd></div>
         </dl>
       </div>
     </section>
@@ -142,10 +149,14 @@
         <div>
           <p class="eyebrow">Et vous ?</p>
           <h2 id="participer-titre">Envie de participer ?</h2>
-          <p class="status">Modalités d’inscription à annoncer</p>
-          <p>Les modalités d’inscription seront publiées sur cette page.</p>
+          <p class="status">La billetterie est ouverte</p>
+          <p>Journée entière : 25 € en tarif individuel ou 50 € en tarif entreprise, petit déjeuner et déjeuner inclus.</p>
         </div>
-        <a class="button button-secondary" href="#format">Comprendre le format <span aria-hidden="true">↗</span></a>
+        <iframe id="haWidgetButton" title="Billetterie SoCraTes Lille 2027" allowtransparency="true" scrolling="no" src="https://www.helloasso.com/associations/socratesfr/evenements/socrates-lille-27/widget-bouton" class="ticket-button"></iframe>
+      </div>
+      <div id="billetterie" class="ticket-widget">
+        <h3>Réserver votre place</h3>
+        <iframe id="haWidget" title="Réserver une place pour SoCraTes Lille 2027" allow="payment 'self' https://paymenthub.helloassopay.com https://helloasso.com" allowtransparency="true" scrolling="auto" src="https://www.helloasso.com/associations/socratesfr/evenements/socrates-lille-27/widget" class="ticket-frame"></iframe>
       </div>
     </section>
 
@@ -158,8 +169,8 @@
         <details><summary>Qu’est-ce qu’un forum ouvert ?</summary><div class="faq-answer"><p>Le programme est construit sur place par les personnes participantes. Les échanges peuvent prendre la forme de discussions, d’ateliers ou de retours d’expérience.</p></div></details>
         <details><summary>Faut-il être expert ou experte pour participer ?</summary><div class="faq-answer"><p>Non. La curiosité, l’envie d’apprendre et de partager comptent davantage que le niveau d’expérience.</p></div></details>
         <details><summary>Puis-je proposer un sujet ?</summary><div class="faq-answer"><p>Oui. Chaque personne participante peut proposer un sujet au moment de construire le programme.</p></div></details>
-        <details><summary>Comment m’inscrire ?</summary><div class="faq-answer"><p>Les modalités d’inscription seront publiées sur cette page.</p><p><a href="#infos-pratiques">Voir les informations pratiques</a></p></div></details>
-        <details><summary>Les repas sont-ils prévus ?</summary><div class="faq-answer"><p>Un petit déjeuner et un déjeuner sont prévus. Des pauses viendront rythmer la journée. Les modalités tarifaires seront annoncées ultérieurement.</p></div></details>
+        <details><summary>Comment m’inscrire ?</summary><div class="faq-answer"><p>La billetterie est ouverte. La journée entière coûte 25 € en tarif individuel ou 50 € en tarif entreprise, petit déjeuner et déjeuner inclus.</p><p><a href="#billetterie">Réserver votre place</a></p></div></details>
+        <details><summary>Les repas sont-ils prévus ?</summary><div class="faq-answer"><p>Oui. Les tarifs individuel (25 €) et entreprise (50 €) pour la journée entière incluent le petit déjeuner et le déjeuner. Des pauses sont également prévues.</p></div></details>
         <details><summary>Faut-il apporter un ordinateur ?</summary><div class="faq-answer"><p>Apporter un ordinateur est encouragé, notamment pour présenter un sujet avec un support visuel.</p></div></details>
       </div>
     </section>
@@ -185,7 +196,7 @@
         <div class="organisation-thanks">
           <h3>Merci à nos partenaires</h3>
           <p>SoCraTes Lille est organisé par <a href="https://www.meetup.com/software-craftsmanship-lille/">Software Craft Lille</a>. Merci à HoppR, Shodo et Epitech pour leur soutien à cette première édition.</p>
-          <p class="contact">Contact de l’organisation : à annoncer.</p>
+          <p class="contact">Contact de l’organisation : <a href="mailto:softwarecraftlille@gmail.com">softwarecraftlille@gmail.com</a></p>
         </div>
       </div>
     </section>
